@@ -3,9 +3,9 @@
 ![](https://github.com/SriNagaBhuvaneshwariInakollu/DL-icp5/blob/master/1%20(2).png)
 ![](https://github.com/SriNagaBhuvaneshwariInakollu/DL-icp5/blob/master/1%20(3).png)
 ![](https://github.com/SriNagaBhuvaneshwariInakollu/DL-icp5/blob/master/1%20(4).png)
+![](https://github.com/SriNagaBhuvaneshwariInakollu/DL-icp5/blob/master/1%20(5).png)
 
 2.Apply GridSearchCV on the source code provided in the class
-![](https://github.com/SriNagaBhuvaneshwariInakollu/DL-icp5/blob/master/1%20(5).png)
 ![](https://github.com/SriNagaBhuvaneshwariInakollu/DL-icp5/blob/master/1%20(6).png)
 ![](https://github.com/SriNagaBhuvaneshwariInakollu/DL-icp5/blob/master/1%20(7).png)
 ![](https://github.com/SriNagaBhuvaneshwariInakollu/DL-icp5/blob/master/1%20(8).png)
